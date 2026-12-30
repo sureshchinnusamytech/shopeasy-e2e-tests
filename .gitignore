@@ -155,3 +155,12 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# Playwright and BDD generated output
+.features-gen/
+automation/.features-gen/
+automation/test-results/
+automation/reports/html/
+automation/automation/
+playwright-report/
+test-results/

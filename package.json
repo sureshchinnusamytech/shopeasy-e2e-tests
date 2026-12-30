@@ -1,0 +1,36 @@
+{
+  "name": "shopeasy-e2e-tests",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "npm run test:bdd",
+    "test:bdd": "bddgen --config=automation/playwright.config.ts && playwright test --config=automation/playwright.config.ts",
+    "test:sequential": "bddgen --config=automation/playwright.config.ts && playwright test --config=automation/playwright.config.ts --workers=1",
+    "test:parallel": "bddgen --config=automation/playwright.config.ts && playwright test --config=automation/playwright.config.ts",
+    "test:headed": "bddgen --config=automation/playwright.config.ts && playwright test --config=automation/playwright.config.ts --workers=1 --headed",
+    "test:chromium": "bddgen --config=automation/playwright.config.ts && playwright test --config=automation/playwright.config.ts --project=chromium",
+    "bdd:generate": "bddgen --config=automation/playwright.config.ts",
+    "typecheck": "tsc --noEmit",
+    "update-results": "node automation/utils/updateExcelResults.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sureshchinnusamytech/shopeasy-e2e-tests.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/sureshchinnusamytech/shopeasy-e2e-tests/issues"
+  },
+  "homepage": "https://github.com/sureshchinnusamytech/shopeasy-e2e-tests#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "exceljs": "^4.4.0",
+    "playwright-bdd": "^10.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^7.1.2"
+  }
+}
